@@ -1,0 +1,8 @@
+{
+  "name": "Aura Local Business BI Assistant",
+  "description": "An AI-powered growth audit and customer sentiment workspace. Audiences can paste Google reviews, describe niche bottlenecks, evaluate local competitors, and generate chronological action paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
